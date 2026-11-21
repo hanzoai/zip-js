@@ -1,5 +1,7 @@
 # @hanzo/zip
 
+[![Open in Hanzo](https://hanzo.app/badges/open-in-hanzo.svg)](https://hanzo.app/dev/open?repo=github.com/hanzoai/zip-js&ref=main&action=open) [![Edit with Hanzo](https://hanzo.app/badges/edit-with-hanzo.svg)](https://hanzo.app/dev/open?repo=github.com/hanzoai/zip-js&ref=main&action=edit) [![Deploy with Hanzo](https://hanzo.app/badges/deploy-with-hanzo.svg)](https://hanzo.app/dev/open?repo=github.com/hanzoai/zip-js&ref=main&action=deploy)
+
 Write zip-mounted handlers in idiomatic TypeScript.
 
 `@hanzo/zip` hides the HIP-0105 calling convention behind a `handler()`
